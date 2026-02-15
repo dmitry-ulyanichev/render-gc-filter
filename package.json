@@ -1,0 +1,16 @@
+{
+  "name": "gc-filter-worker",
+  "version": "1.0.0",
+  "description": "Steam Game Coordinator filter worker - Docker service",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "steam-user": "^5.2.3",
+    "steam-totp": "^2.1.1",
+    "globaloffensive": "^3.2.0",
+    "steamid": "^2.0.0"
+  },
+  "license": "ISC"
+}
