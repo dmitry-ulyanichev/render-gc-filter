@@ -22,7 +22,7 @@ function logToFile(message, type = 'info') {
             const logFile = type === 'error' ? 'gc_worker_error.log' : 'gc_worker_main.log';
             fs.appendFileSync(path.join(LOG_DIR, logFile), logMessage);
         } catch (err) {
-            // Silently ignore file write errors
+            // Silently ignore all file write errors
         }
     }
 }
