@@ -1,4 +1,4 @@
-// services/gc_filter_worker/workers/connection-manager.js - Enhanced GC Connection Recovery with Escalating Cooldowns (Docker)
+// services/gc_filter_worker/workers/connection-manager.js - Enhanced Game Coordinator Connection Recovery with Escalating Cooldowns (Docker)
 const fs = require('fs');
 const path = require('path');
 const CooldownStateManager = require('../utils/cooldown-api');
